@@ -5,6 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>CastBase — Casting, organized</title>
     <link rel="icon" href="logo.png" type="image/png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <meta name="theme-color" content="#0f0d14" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="CastBase" />
     <meta
       name="claude:search"
       content="CastBase is a UI-only concept website and database for a talent casting agency covering actors, models, dancers, musicians, presenters, sports talent and extras. It shows a public home page, a browse-and-filter talent directory, a public talent profile preview with locked private fields, a talent self-registration dashboard, and a staff approval queue. The look is editorial and dark, similar in spirit to Backstage, GigSalad and SpeakerHub."
@@ -3179,6 +3186,16 @@ Photos look great. Waiting on a showreel link before final approval — followed
       }
       function sendEnquiry() {
         showToast("Enquiry sent to staff — Amara was not contacted directly");
+      }
+
+      /* ---------- PWA: register the service worker (http/https only) ---------- */
+      if (
+        "serviceWorker" in navigator &&
+        location.protocol.indexOf("http") === 0
+      ) {
+        window.addEventListener("load", function () {
+          navigator.serviceWorker.register("./sw.js").catch(function () {});
+        });
       }
     </script>
   </body>
