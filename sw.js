@@ -1,10 +1,10 @@
-/* CastBase service worker — offline-capable PWA shell.
+/* CastBase service worker, offline-capable PWA shell.
    Strategy:
    - Navigations: network-first, fall back to the cached app shell when offline.
    - Everything else (same-origin assets, Unsplash photos, Fontshare CSS,
      lucide icons): cache-first, refreshed in the background when possible.
    Bump the cache name whenever the app shell changes. */
-const CACHE = "castbase-v1";
+const CACHE = "castbase-v2";
 
 const APP_SHELL = [
   "./",

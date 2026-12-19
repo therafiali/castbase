@@ -1,7 +1,7 @@
 {
-  "name": "CastBase — Casting, organized",
+  "name": "CastBase | Casting, organized",
   "short_name": "CastBase",
-  "description": "A casting database for any kind of talent — actors, models, dancers, musicians, presenters, sports talent, and extras.",
+  "description": "A casting database for any kind of talent, actors, models, dancers, musicians, presenters, sports talent, and extras.",
   "id": "./",
   "start_url": "./",
   "scope": "./",
